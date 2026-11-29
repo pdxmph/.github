@@ -1,0 +1,10 @@
+name: "Claude: fix this (review)"
+description: "Claude works on it and stops at a PR for review"
+labels: [claude]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: "What's wrong / what you want"
+    validations:
+      required: true

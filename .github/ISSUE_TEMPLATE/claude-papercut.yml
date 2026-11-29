@@ -1,0 +1,10 @@
+name: "Claude: papercut (ship direct)"
+description: "Small fix; Claude ships it directly"
+labels: [claude, papercut]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: "What's wrong / what you want"
+    validations:
+      required: true
