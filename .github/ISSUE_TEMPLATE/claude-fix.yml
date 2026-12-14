@@ -8,3 +8,9 @@ body:
       label: "What's wrong / what you want"
     validations:
       required: true
+  - type: checkboxes
+    id: not-yet
+    attributes:
+      label: "Not yet"
+      options:
+        - label: "File it, but don't start it"
