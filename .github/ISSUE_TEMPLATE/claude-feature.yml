@@ -21,3 +21,9 @@ body:
       label: "Done looks like"
     validations:
       required: false
+  - type: checkboxes
+    id: not-yet
+    attributes:
+      label: "Not yet"
+      options:
+        - label: "File it, but don't start it"
