@@ -1,0 +1,24 @@
+name: "Claude: new product / major feature (design first)"
+description: "Goes to the studio for the design session; nothing is built until you say go"
+labels: [design-session]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: "What it is"
+      description: "In your words. Half-formed is fine."
+    validations:
+      required: true
+  - type: textarea
+    id: for
+    attributes:
+      label: "What it's for"
+    validations:
+      required: false
+  - type: textarea
+    id: exists
+    attributes:
+      label: "What exists already"
+      description: "Products, repos, notes or earlier tries it touches"
+    validations:
+      required: false
